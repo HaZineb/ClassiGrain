@@ -7802,13 +7802,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Projet-1---Classification-morphologique-de-grains-de-haricots-secs">Projet 1 - Classification morphologique de grains de haricots secs<a class="anchor-link" href="#Projet-1---Classification-morphologique-de-grains-de-haricots-secs">¶</a></h1><p>Cette partie correspond uniquement au :</p>
-<ul>
-<li><code>02_load_dataset</code></li>
-<li><code>03_problem_understanding</code></li>
-<li><code>04_dataset_description</code></li>
-<li><code>05_exploratory_data_analysis</code></li>
-</ul>
+<h1 id="Projet-1---Classification-morphologique-de-grains-de-haricots-secs">Projet 1 - Classification morphologique de grains de haricots secs<a class="anchor-link" href="#Projet-1---Classification-morphologique-de-grains-de-haricots-secs">¶</a></h1><h1 id="Partie-1-:-Compr%C3%A9hension-et-exploration-des-donn%C3%A9es">Partie 1 : Compréhension et exploration des données<a class="anchor-link" href="#Partie-1-:-Compr%C3%A9hension-et-exploration-des-donn%C3%A9es">¶</a></h1><p>Cette partie présente le chargement du dataset, la compréhension du problème de classification, la description des variables et l'analyse exploratoire des données.</p>
+<p>Il constitue la première partie du projet et prépare les étapes de prétraitement puis de modélisation.</p>
 </div>
 </div>
 </div>
@@ -7819,7 +7814,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="02_load_dataset">02_load_dataset<a class="anchor-link" href="#02_load_dataset">¶</a></h2>
+<h2 id="1.1-Chargement-du-dataset">1.1 Chargement du dataset<a class="anchor-link" href="#1.1-Chargement-du-dataset">¶</a></h2>
 </div>
 </div>
 </div>
@@ -8127,7 +8122,7 @@ Les données proviennent d'images de grains de haricots secs. Les images ont ét
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="03_problem_understanding">03_problem_understanding<a class="anchor-link" href="#03_problem_understanding">¶</a></h2><p>Le projet consiste à classer des grains de haricots secs selon leur morphologie. Chaque ligne du dataset représente un grain de haricot décrit par plusieurs mesures numériques.</p>
+<h2 id="1.2-Compr%C3%A9hension-du-probl%C3%A8me">1.2 Compréhension du problème<a class="anchor-link" href="#1.2-Compr%C3%A9hension-du-probl%C3%A8me">¶</a></h2><p>Le projet consiste à classer des grains de haricots secs selon leur morphologie. Chaque ligne du dataset représente un grain de haricot décrit par plusieurs mesures numériques.</p>
 <p>Le problème étudié est un problème de <strong>classification supervisée multiclasse</strong>, car la classe de chaque grain est déjà connue et il existe plusieurs classes possibles.</p>
 <p>La variable cible est <strong><code>Class</code></strong>. Elle indique la variété du haricot.</p>
 <p><strong>Objectif métier :</strong> aider à reconnaître automatiquement les variétés de haricots secs à partir de leurs caractéristiques morphologiques.</p>
@@ -8142,7 +8137,7 @@ Les données proviennent d'images de grains de haricots secs. Les images ont ét
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="04_dataset_description">04_dataset_description<a class="anchor-link" href="#04_dataset_description">¶</a></h2>
+<h2 id="1.3-Description-du-dataset">1.3 Description du dataset<a class="anchor-link" href="#1.3-Description-du-dataset">¶</a></h2>
 </div>
 </div>
 </div>
@@ -8426,7 +8421,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="05_exploratory_data_analysis">05_exploratory_data_analysis<a class="anchor-link" href="#05_exploratory_data_analysis">¶</a></h2>
+<h2 id="1.4-Analyse-exploratoire-des-donn%C3%A9es">1.4 Analyse exploratoire des données<a class="anchor-link" href="#1.4-Analyse-exploratoire-des-donn%C3%A9es">¶</a></h2>
 </div>
 </div>
 </div>
@@ -9115,7 +9110,7 @@ Name: count, dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Chapitre-2-:-Pr%C3%A9traitement-des-Donn%C3%A9es">Chapitre 2 : Prétraitement des Données<a class="anchor-link" href="#Chapitre-2-:-Pr%C3%A9traitement-des-Donn%C3%A9es">¶</a></h1>
+<h1 id="Partie-2-:-Pr%C3%A9traitement-des-Donn%C3%A9es">Partie 2 : Prétraitement des Données<a class="anchor-link" href="#Partie-2-:-Pr%C3%A9traitement-des-Donn%C3%A9es">¶</a></h1>
 </div>
 </div>
 </div>
@@ -9575,7 +9570,7 @@ Le dataset est divisé en deux ensembles :</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Chapitre-3-:-Mod%C3%A9lisation-et-%C3%89valuation">Chapitre 3 : Modélisation et Évaluation<a class="anchor-link" href="#Chapitre-3-:-Mod%C3%A9lisation-et-%C3%89valuation">¶</a></h1><h2 id="3.1-Initialisation-et-Entra%C3%AEnement-des-Mod%C3%A8les">3.1 Initialisation et Entraînement des Modèles<a class="anchor-link" href="#3.1-Initialisation-et-Entra%C3%AEnement-des-Mod%C3%A8les">¶</a></h2>
+<h1 id="Partie-3-:-Mod%C3%A9lisation-et-%C3%89valuation">Partie 3 : Modélisation et Évaluation<a class="anchor-link" href="#Partie-3-:-Mod%C3%A9lisation-et-%C3%89valuation">¶</a></h1><h2 id="3.1-Initialisation-et-Entra%C3%AEnement-des-Mod%C3%A8les">3.1 Initialisation et Entraînement des Modèles<a class="anchor-link" href="#3.1-Initialisation-et-Entra%C3%AEnement-des-Mod%C3%A8les">¶</a></h2>
 </div>
 </div>
 </div>
